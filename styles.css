@@ -1,0 +1,102 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff7fb;
+    color: #333;
+    line-height: 1.6;
+    font-family: 'Merriweather', 'Playfair Display', Georgia, serif;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #485665;
+    border-bottom: 1px solid #f3d6e6;
+}
+
+.logo {
+    height: 55px;
+    width: auto;
+}
+
+nav a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: #1d3153;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #e46b9a;
+}
+
+/* ------------------------------
+   INTRO SECTION LAYOUT
+--------------------------------*/
+.intro-section {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    flex-wrap: wrap;
+}
+
+/* ------------------------------
+   INTRO CARDS
+--------------------------------*/
+.intro-card {
+    background-color: white;
+    padding: 1.8rem;
+    border-radius: 18px;
+    width: 45%;
+    min-width: 300px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.left-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.intro-title {
+    font-size: 2rem;
+    color: #1d3153;
+    margin-bottom: 1rem;
+}
+
+.intro-text {
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.intro-image {
+    width: 100%;
+    border-radius: 16px;
+    margin-top: 1rem;
+}
+
+/* ------------------------------
+   RIGHT CARD
+--------------------------------*/
+.card-title {
+    font-size: 1.4rem;
+    color: #1d3153;
+    margin-bottom: 1rem;
+}
+
+.card-text {
+    color: #555;
+    font-size: 1rem;
+}
+
+/* ------------------------------
+   READY TO DIVE IN
